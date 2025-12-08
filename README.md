@@ -3,6 +3,8 @@
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
 <img src="https://github.com/user-attachments/assets/7f879d01-8141-4efe-bea4-072ae1f74abe" width="200" />
+<img src="https://github.com/user-attachments/assets/5897dab6-0df9-435f-ba23-da32ca897632" width="200" />
+<img src="https://github.com/user-attachments/assets/716bab16-e8d8-4bb1-b922-978f41fa4441" width="200" />
 
 ## Get started
 
