@@ -23,8 +23,7 @@ export default function index() {
                     resizeMode="cover"
                 />
             </View>
-
-            <Text style={styles.text}>Launching your React Native journey into orbit!</Text>
+            <Text style={styles.text}>Welcome! 👋</Text>
         </View>
     );
 }
@@ -32,7 +31,7 @@ export default function index() {
 const styles = StyleSheet.create({
     container: {
         flex: 1,
-        backgroundColor: "#5c6191ff",
+        backgroundColor: "#3A8DFF",
         alignItems: "center",
         justifyContent: "space-around",
         paddingVertical: 100,
