@@ -1,10 +1,16 @@
-# Welcome to your Expo app 👋
+# Welcome to Learn React-Native App
+<p>This cross platform helps to learn React-Native faster, easier, and in more interactive way!. This is mainly for students who want to make there carrier peak in JS environment. This app is still in the development process so if you wana to contribute in this project just connect me with email or via linkedin.</p>
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
-
+## Mobile view
 <img src="https://github.com/user-attachments/assets/7f879d01-8141-4efe-bea4-072ae1f74abe" width="200" />
-<img src="https://github.com/user-attachments/assets/5897dab6-0df9-435f-ba23-da32ca897632" width="200" />
 <img src="https://github.com/user-attachments/assets/716bab16-e8d8-4bb1-b922-978f41fa4441" width="200" />
+<img src="https://github.com/user-attachments/assets/5897dab6-0df9-435f-ba23-da32ca897632" width="200" />
+
+---
+
+## Web view
+<img src="https://github.com/user-attachments/assets/3153fa80-3b54-4a88-acbb-9c96a0fa0db1" width="500" />
+<img src="https://github.com/user-attachments/assets/8a794d79-57b6-4d54-be91-0bafbbd6006b" width="500" />
 
 ## Get started
 
